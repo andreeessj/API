@@ -1,0 +1,31 @@
+2025-09-27 15:13:39,925 - INFO - ✅ Servicio mejorado inicializado - Con control de estado
+2025-09-27 15:13:39,926 - INFO - 🚀 Servicio mejorado iniciado - Intervalo: 1 min
+2025-09-27 15:13:39,935 - INFO - 🔄 CICLO INTELIGENTE - Solo correos nuevos
+2025-09-27 15:13:39,938 - INFO - 🆕 Correos nuevos desde ID 0: 0
+2025-09-27 15:13:39,939 - INFO - 😴 No hay correos nuevos
+2025-09-27 15:14:39,939 - INFO - 🔄 CICLO INTELIGENTE - Solo correos nuevos
+2025-09-27 15:14:39,948 - INFO - 🆕 Correos nuevos desde ID 0: 0
+2025-09-27 15:14:39,948 - INFO - 😴 No hay correos nuevos
+2025-09-27 15:15:39,949 - INFO - 🔄 CICLO INTELIGENTE - Solo correos nuevos
+2025-09-27 15:15:39,959 - INFO - 🆕 Correos nuevos desde ID 0: 0
+2025-09-27 15:15:39,959 - INFO - 😴 No hay correos nuevos
+2025-09-27 15:16:39,960 - INFO - 🔄 CICLO INTELIGENTE - Solo correos nuevos
+2025-09-27 15:16:39,968 - INFO - 🆕 Correos nuevos desde ID 5: 5
+2025-09-27 15:16:39,975 - INFO - 🔍 Analizando correo 1: Todo funciona...
+2025-09-27 15:16:51,860 - INFO - 🟢 Correo 1 analizado y guardado
+2025-09-27 15:16:52,869 - INFO - 🔍 Analizando correo 2: pruebaaaaaa...
+2025-09-27 15:16:58,412 - INFO - 🟢 Correo 2 analizado y guardado
+2025-09-27 15:16:59,421 - INFO - 🔍 Analizando correo 3: abrelo...
+2025-09-27 15:17:06,696 - INFO - 🔴 Correo 3 analizado y guardado
+2025-09-27 15:17:07,705 - INFO - 🔍 Analizando correo 4: automatico?...
+2025-09-27 15:17:12,419 - INFO - 🟢 Correo 4 analizado y guardado
+2025-09-27 15:17:13,426 - INFO - 🔍 Analizando correo 5: prueba automatica...
+2025-09-27 15:17:16,846 - INFO - 🟢 Correo 5 analizado y guardado
+2025-09-27 15:17:17,847 - INFO - ✅ Ciclo completado. Nuevos analizados: 5
+2025-09-27 15:18:17,848 - INFO - 🔄 CICLO INTELIGENTE - Solo correos nuevos
+2025-09-27 15:18:17,856 - INFO - 🆕 Correos nuevos desde ID 5: 0
+2025-09-27 15:18:17,857 - INFO - 😴 No hay correos nuevos
+2025-09-27 15:19:17,857 - INFO - 🔄 CICLO INTELIGENTE - Solo correos nuevos
+2025-09-27 15:19:17,865 - INFO - 🆕 Correos nuevos desde ID 5: 0
+2025-09-27 15:19:17,866 - INFO - 😴 No hay correos nuevos
+2025-09-27 15:19:25,531 - INFO - 🛑 Servicio detenido

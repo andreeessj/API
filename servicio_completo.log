@@ -1,0 +1,36 @@
+2025-09-27 15:19:49,775 - INFO - ✅ Servicio COMPLETO inicializado (Extrae + Analiza)
+2025-09-27 15:19:49,776 - INFO - 🚀 Servicio COMPLETO iniciado - Cada 1 minuto(s)
+2025-09-27 15:19:49,776 - INFO - 🔄 CICLO COMPLETO: Extraer + Analizar
+2025-09-27 15:19:49,776 - INFO - 📥 EXTRAYENDO correos nuevos de Roundcube...
+2025-09-27 15:19:49,842 - INFO - ✅ 10 correos nuevos extraídos
+2025-09-27 15:19:51,849 - INFO - 📧 Pendientes: 5 | Nuevos: 5
+2025-09-27 15:19:51,856 - INFO - 🔍 Analizando: Ultimo mail...
+2025-09-27 15:20:05,605 - INFO - 🟢 Correo 6 analizado
+2025-09-27 15:20:06,614 - INFO - 🔍 Analizando: Notificacion Horario...
+2025-09-27 15:20:10,214 - INFO - 🟢 Correo 7 analizado
+2025-09-27 15:20:11,222 - INFO - 🔍 Analizando: Baja de equipo...
+2025-09-27 15:20:14,404 - INFO - 🟢 Correo 8 analizado
+2025-09-27 15:20:15,412 - INFO - 🔍 Analizando: url...
+2025-09-27 15:20:19,018 - INFO - 🟢 Correo 9 analizado
+2025-09-27 15:20:20,022 - INFO - 🔍 Analizando: prueba admin...
+2025-09-27 15:20:25,059 - INFO - 🟢 Correo 10 analizado
+2025-09-27 15:20:26,067 - INFO - 📊 Stats: 10 extraídos | 5 analizados | Total: 10
+2025-09-27 15:21:26,068 - INFO - 🔄 CICLO COMPLETO: Extraer + Analizar
+2025-09-27 15:21:26,069 - INFO - 📥 EXTRAYENDO correos nuevos de Roundcube...
+2025-09-27 15:21:26,169 - INFO - ✅ 10 correos nuevos extraídos
+2025-09-27 15:21:28,176 - INFO - 📧 Pendientes: 0 | Nuevos: 0
+2025-09-27 15:21:28,182 - INFO - 📊 Stats: 10 extraídos | 0 analizados | Total: 10
+2025-09-27 15:21:33,076 - INFO - 🛑 Servicio detenido
+2025-09-27 15:21:37,449 - INFO - ✅ Servicio COMPLETO inicializado (Extrae + Analiza)
+2025-09-27 15:21:37,449 - INFO - 🚀 Servicio COMPLETO iniciado - Cada 1 minuto(s)
+2025-09-27 15:21:37,449 - INFO - 🔄 CICLO COMPLETO: Extraer + Analizar
+2025-09-27 15:21:37,450 - INFO - 📥 EXTRAYENDO correos nuevos de Roundcube...
+2025-09-27 15:21:37,498 - INFO - ✅ 10 correos nuevos extraídos
+2025-09-27 15:21:39,505 - INFO - 📧 Pendientes: 0 | Nuevos: 0
+2025-09-27 15:21:39,512 - INFO - 📊 Stats: 10 extraídos | 0 analizados | Total: 10
+2025-09-27 15:22:39,512 - INFO - 🔄 CICLO COMPLETO: Extraer + Analizar
+2025-09-27 15:22:39,513 - INFO - 📥 EXTRAYENDO correos nuevos de Roundcube...
+2025-09-27 15:22:39,621 - INFO - ✅ 10 correos nuevos extraídos
+2025-09-27 15:22:41,628 - INFO - 📧 Pendientes: 0 | Nuevos: 0
+2025-09-27 15:22:41,636 - INFO - 📊 Stats: 10 extraídos | 0 analizados | Total: 10
+2025-09-27 15:23:03,951 - INFO - 🛑 Servicio detenido
